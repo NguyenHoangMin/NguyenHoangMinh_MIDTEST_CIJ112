@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+.app-wrapper {
+  @apply min-h-screen bg-[#0f1117] text-white;
+}
+
+.header {
+  @apply flex items-center justify-between px-10 py-4;
+}
+.header-logo {
+  @apply text-2xl font-bold text-white tracking-wide;
+}
+.header-nav {
+  @apply flex items-center gap-10;
+}
+
+
+.header-nav a {
+  @apply text-gray-400 hover:text-white transition-colors text-sm cursor-pointer;
+}
+
+.header-search {
+  @apply flex items-center bg-[#2a2d3a] rounded-full px-4 py-2 gap-2 w-56;
+}
+
+ 
+.header-search input {
+  @apply bg-transparent text-sm text-gray-300 placeholder-gray-500 outline-none w-full;
+}
+.main-content {
+  @apply px-10 pb-10;
+}
+
+
+.explore-title {
+  @apply text-3xl font-bold mb-1;
+}
+
+.explore-subtitle {
+  @apply text-gray-400 text-sm mb-4;
+}
+.banner {
+  @apply relative w-full h-80 rounded-2xl overflow-hidden mb-8;
+}
+
+.banner-img {
+  @apply w-full h-full object-cover;
+}
+
+.banner-overlay {
+  @apply absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent;
+}
+
+.banner-info {
+  @apply absolute bottom-6 left-6 max-w-sm;
+}
+
+.banner-title {
+  @apply text-2xl font-bold mb-2;
+}
+.banner-desc {
+  @apply text-gray-300 text-xs leading-relaxed line-clamp-3;
+}
+.section-title {
+  @apply text-2xl font-bold mb-4;
+}
+
+.movie-grid {
+  @apply grid grid-cols-6 gap-4; 
+}
+
+.movie-card {
+  @apply cursor-pointer rounded-xl overflow-hidden relative; 
+}
+
+.movie-card-img-wrapper {
+  @apply relative w-full aspect-[2/3] rounded-xl overflow-hidden bg-[#2a2d3a];
+}
+
+.movie-card-img {
+  @apply w-full h-full object-cover transition-transform duration-300 group-hover:scale-105;
+}
+
+.movie-card-overlay {
+  @apply absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent;
+}
+
+.movie-card-info {
+  @apply mt-2 px-1;
+}
+
+.movie-card-ep {
+  @apply text-xs text-gray-400 mb-0.5;
+}
+.movie-card-name {
+  @apply text-sm font-semibold leading-tight line-clamp-2;
+}
